@@ -4,7 +4,7 @@
 # 用法：go build -o bin/miniraft-node ./cmd/miniraft-node
 #       scripts/demote_lagging.sh [写入条数=2000] [learner-demote-ms=3000] [起始端口=8901]
 # stdout 两组一行：phase acked attempted p50_ms p99_ms voters learners；
-# 每个数字的日志原文行进 stderr 的「证据」块（6.2 §2）。
+# 每个数字的日志原文行进 stderr 的「证据」块（6.2 §1）。
 set -euo pipefail
 
 WRITES="${1:-2000}"
